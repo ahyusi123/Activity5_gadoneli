@@ -1,0 +1,5 @@
+.post-item { display:flex; flex-direction:column; gap:12px; padding:18px 19px; border:1px solid #ececf4; border-radius:12px; background:#fff; }
+.post-content { display:flex; flex-direction:row; justify-content:space-between; align-items:center; gap:12px; }
+.post-header { color:#30354a; font-weight:750; font-size:12px; }
+.post-timestamp { color:#9a9db0; font-size:10px; }
+.post-message { margin:0; font-size:13px; color:#555c72; line-height:1.7; white-space:pre-wrap; word-break:break-word; }
